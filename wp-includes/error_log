@@ -1,0 +1,28 @@
+[07-Aug-2020 21:16:53 UTC] PHP Warning:  Use of undefined constant ABSPATH - assumed 'ABSPATH' (this will throw an Error in a future version of PHP) in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[07-Aug-2020 21:16:53 UTC] PHP Warning:  Use of undefined constant WPINC - assumed 'WPINC' (this will throw an Error in a future version of PHP) in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[07-Aug-2020 21:16:53 UTC] PHP Warning:  require(ABSPATHWPINC/option.php): failed to open stream: No such file or directory in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[07-Aug-2020 21:16:53 UTC] PHP Warning:  require(ABSPATHWPINC/option.php): failed to open stream: No such file or directory in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[07-Aug-2020 21:16:53 UTC] PHP Fatal error:  require(): Failed opening required 'ABSPATHWPINC/option.php' (include_path='.:/opt/cpanel/ea-php73/root/usr/share/pear') in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[08-Aug-2020 18:28:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function _deprecated_file() in /home/kbizcom/public_html/wp-includes/locale.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/kbizcom/public_html/wp-includes/locale.php on line 11
+[09-Aug-2020 09:54:41 UTC] PHP Fatal error:  Uncaught Error: Class 'Walker' not found in /home/kbizcom/public_html/wp-includes/class-walker-nav-menu.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/kbizcom/public_html/wp-includes/class-walker-nav-menu.php on line 17
+[31-Jan-2021 08:53:09 UTC] PHP Warning:  Use of undefined constant ABSPATH - assumed 'ABSPATH' (this will throw an Error in a future version of PHP) in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[31-Jan-2021 08:53:09 UTC] PHP Warning:  Use of undefined constant WPINC - assumed 'WPINC' (this will throw an Error in a future version of PHP) in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[31-Jan-2021 08:53:09 UTC] PHP Warning:  require(ABSPATHWPINC/option.php): failed to open stream: No such file or directory in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[31-Jan-2021 08:53:09 UTC] PHP Warning:  require(ABSPATHWPINC/option.php): failed to open stream: No such file or directory in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[31-Jan-2021 08:53:09 UTC] PHP Fatal error:  require(): Failed opening required 'ABSPATHWPINC/option.php' (include_path='.:/opt/cpanel/ea-php73/root/usr/share/pear') in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[16-Feb-2021 16:35:53 UTC] PHP Warning:  Use of undefined constant ABSPATH - assumed 'ABSPATH' (this will throw an Error in a future version of PHP) in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[16-Feb-2021 16:35:53 UTC] PHP Warning:  Use of undefined constant WPINC - assumed 'WPINC' (this will throw an Error in a future version of PHP) in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[16-Feb-2021 16:35:53 UTC] PHP Warning:  require(ABSPATHWPINC/option.php): failed to open stream: No such file or directory in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[16-Feb-2021 16:35:53 UTC] PHP Warning:  require(ABSPATHWPINC/option.php): failed to open stream: No such file or directory in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[16-Feb-2021 16:35:53 UTC] PHP Fatal error:  require(): Failed opening required 'ABSPATHWPINC/option.php' (include_path='.:/opt/cpanel/ea-php73/root/usr/share/pear') in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[21-Feb-2021 12:15:05 UTC] PHP Warning:  Use of undefined constant ABSPATH - assumed 'ABSPATH' (this will throw an Error in a future version of PHP) in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[21-Feb-2021 12:15:05 UTC] PHP Warning:  Use of undefined constant WPINC - assumed 'WPINC' (this will throw an Error in a future version of PHP) in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[21-Feb-2021 12:15:05 UTC] PHP Warning:  require(ABSPATHWPINC/option.php): failed to open stream: No such file or directory in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[21-Feb-2021 12:15:05 UTC] PHP Warning:  require(ABSPATHWPINC/option.php): failed to open stream: No such file or directory in /home/kbizcom/public_html/wp-includes/functions.php on line 8
+[21-Feb-2021 12:15:05 UTC] PHP Fatal error:  require(): Failed opening required 'ABSPATHWPINC/option.php' (include_path='.:/opt/cpanel/ea-php73/root/usr/share/pear') in /home/kbizcom/public_html/wp-includes/functions.php on line 8
